@@ -1,6 +1,6 @@
 {
   "date_line": "5 DECEMBER 2026",
-  "weekday": "FRIDAY",
+  "weekday": "SATURDAY",
   "edition": "EVENING EDITION",
   "stories": 33,
   "leadCoords": [[56.3, 26.3], [37.62, 55.75], [-77.04, 38.9]],
@@ -20,7 +20,7 @@
     {"figure": "30%", "caption": "STAFF CUTS AT AIRASIA MOVE, SOURCES SAY", "time": "KOREA TIMES"}
   ],
   "timeline": [
-    {"time": "00:00", "text": "Friday opens with the Gulf F-16 loss leading US and UK wires"},
+    {"time": "00:00", "text": "Saturday opens with the Gulf F-16 loss leading US and UK wires"},
     {"time": "03:11", "text": "CNN, RT, Sky and AllAfrica front pages captured live"},
     {"time": "03:13", "text": "Korea Times feed captured live"},
     {"time": "03:27", "text": "France24 capture completes the six-source window"},
@@ -139,6 +139,6 @@
     "CLAIM": "asserted, no corroboration"
   },
   "tally": {"CONFIRMED": 6, "OFFICIAL": 0, "REPORTED": 27, "CLAIM": 0},
-  "attribution": "AS REPORTED INTO FRIDAY 15:06 UTC · CNN LITE · RT WIRE · SKY NEWS · KOREA TIMES · ALLAFRICA · FRANCE24 · DIRECT-LIVE · NO OCEANIA SOURCE REACHABLE",
-  "method": "EVERY ITEM CARRIED OR FIRST FOLLOWED INTO FRIDAY 15:06 UTC · CLAIMS ATTRIBUTED TO SOURCE"
+  "attribution": "AS REPORTED INTO SATURDAY 15:06 UTC · CNN LITE · RT WIRE · SKY NEWS · KOREA TIMES · ALLAFRICA · FRANCE24 · DIRECT-LIVE · NO OCEANIA SOURCE REACHABLE",
+  "method": "EVERY ITEM CARRIED OR FIRST FOLLOWED INTO SATURDAY 15:06 UTC · CLAIMS ATTRIBUTED TO SOURCE"
 }

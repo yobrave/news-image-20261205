@@ -1,16 +1,16 @@
-# World News Notes — Friday, 5 December 2026
+# World News Notes — Saturday, 5 December 2026
 
 Curation notes for `news-image-20261205`, built from direct-live captures of six news
-front pages/feeds taken into Friday 03:27 UTC (Wayback Machine unreachable for the
+front pages/feeds taken into Saturday 03:27 UTC (Wayback Machine unreachable for the
 third consecutive day, so no archived snapshots were available). Sources: CNN Lite,
-RT, Sky News, AllAfrica, Korea Times, France24. Live captures taken early Friday UTC
-carry Thursday-evening follow-ups alongside genuinely new Friday stories; every item
+RT, Sky News, AllAfrica, Korea Times, France24. Live captures taken early Saturday UTC
+carry US Friday-evening follow-ups alongside genuinely new Saturday stories; every item
 below was cross-checked against the capture window, and anything clearly dated to an
 earlier day is excluded and listed under DATE CHECK. An Oceania source could not be
 reached (RNZ and ABC Australia both timed out), so Oceania coverage is declared
 absent today. A probe re-capture of the CNN wire at 04:20 UTC found only wording
 upgrades on stories already curated here; a second probe at 15:06 UTC then brought
-in the afternoon wire, adding three genuinely new Friday stories (curated into
+in the afternoon wire, adding three genuinely new Saturday stories (curated into
 items 29, 31 and 32 below).
 
 ## Snapshot sources
