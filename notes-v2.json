@@ -1,0 +1,144 @@
+{
+  "date_line": "5 DECEMBER 2026",
+  "weekday": "FRIDAY",
+  "edition": "EVENING EDITION",
+  "stories": 33,
+  "leadCoords": [[56.3, 26.3], [37.62, 55.75], [-77.04, 38.9]],
+  "deck": [
+    "US F-16 down over Hormuz",
+    "Russia summons envoys over 'fake' tape",
+    "Nvidia delays filing in Huang probe",
+    "100+ dead in Mauritania capsize",
+    "BBC loses Trump $10bn appeal"
+  ],
+  "stats": [
+    {"figure": "600k+", "caption": "RUSSIAN TROOPS KILLED, MI6 CHIEF SAYS", "time": "CNN"},
+    {"figure": "100+", "caption": "DEAD IN MAURITANIA BOAT CAPSIZE", "time": "ALLAFRICA"},
+    {"figure": "$10bn", "caption": "BBC LOSES TRUMP DEFAMATION APPEAL", "time": "RT"},
+    {"figure": "$50k", "caption": "BITCOIN LOWEST SINCE 2024", "time": "KOREA TIMES"},
+    {"figure": "11", "caption": "KILLED IN BOKO HARAM BORNO RAID", "time": "ALLAFRICA"},
+    {"figure": "30%", "caption": "STAFF CUTS AT AIRASIA MOVE, SOURCES SAY", "time": "KOREA TIMES"}
+  ],
+  "timeline": [
+    {"time": "00:00", "text": "Friday opens with the Gulf F-16 loss leading US and UK wires"},
+    {"time": "03:11", "text": "CNN, RT, Sky and AllAfrica front pages captured live"},
+    {"time": "03:13", "text": "Korea Times feed captured live"},
+    {"time": "03:27", "text": "France24 capture completes the six-source window"},
+    {"time": "15:06", "text": "CNN probe adds Waltz pick, MI6 toll, Rome blasts"}
+  ],
+  "heroes": [
+    {
+      "label": "CONFIRMED",
+      "head": "US Military Confirms F-16 Down; Pilot Rescued",
+      "deck": "CNN & Sky News: fighter went down near the strait; Korea Times says a drone boat helped reach the pilot.",
+      "why": "Back-to-back Gulf incidents after Iran's mine claim keep the strait on edge.",
+      "sources": ["CNN", "SKY NEWS", "KOREA TIMES"],
+      "scene": "hormuz"
+    },
+    {
+      "label": "REPORTED",
+      "head": "Russia Summons UK, French Envoys Over 'Fake' Tape",
+      "deck": "RT & France24: Kremlin pushes the purported 'war until 2029' call as real; London and Paris brand it fabricated.",
+      "why": "Nuclear-war rhetoric between nuclear powers is the week's sharpest escalation.",
+      "sources": ["RT", "FRANCE24"],
+      "scene": "tape"
+    },
+    {
+      "label": "CONFIRMED",
+      "head": "Nvidia Delays Key Filing as Huang Probe Widens",
+      "deck": "CNN & Korea Times: filing held back while the CEO inquiry proceeds; Trump says he saw nothing criminal.",
+      "why": "The world's most valuable chipmaker stalling disclosure rattles AI markets.",
+      "sources": ["CNN", "KOREA TIMES"],
+      "scene": "heat"
+    }
+  ],
+  "columns": [
+    {
+      "continent": "EUROPE & RUSSIA",
+      "scene": "flags",
+      "items": [
+        {"num": "04", "place": "WARSAW", "text": "Poland floats shooting down Russian drones over Ukrainian airspace.", "source": "France24", "label": "REPORTED"},
+        {"num": "05", "place": "MOSCOW", "text": "Five dead at secretive Russian nuclear research facility.", "source": "CNN+Sky", "label": "CONFIRMED"},
+        {"num": "06", "place": "LONDON", "text": "BBC loses appeal against Trump's $10bn defamation suit.", "source": "RT", "label": "REPORTED"},
+        {"num": "07", "place": "LONDON", "text": "UK grid CEO steps down over blackout-risk claims.", "source": "RT", "label": "REPORTED"}
+      ]
+    },
+    {
+      "continent": "MIDDLE EAST & ASIA",
+      "scene": "siege",
+      "items": [
+        {"num": "08", "place": "BEIRUT", "text": "Hezbollah 'day of rage' rallies; group vows to guard its weapons.", "source": "CNN+RT+F24", "label": "CONFIRMED"},
+        {"num": "09", "place": "TEHRAN", "text": "Iran's president says ready for dialogue with Washington.", "source": "Korea Times", "label": "REPORTED"},
+        {"num": "10", "place": "PAKISTAN", "text": "Militants storm Barrick copper mine, take foreign hostages.", "source": "CNN", "label": "REPORTED"},
+        {"num": "11", "place": "BETHLEHEM", "text": "Settlers torch West Bank church; leaders condemn 'terror' attacks.", "source": "RT", "label": "REPORTED"}
+      ]
+    },
+    {
+      "continent": "AFRICA",
+      "scene": "delegates",
+      "items": [
+        {"num": "12", "place": "ADDIS ABABA", "text": "Lawmakers back constitution change; Abiy set to become president.", "source": "AllAfrica+F24", "label": "CONFIRMED"},
+        {"num": "13", "place": "NOUAKCHOTT", "text": "Over 100 dead in migrant boat capsize off Mauritania.", "source": "AllAfrica", "label": "REPORTED"},
+        {"num": "14", "place": "BORNO", "text": "Boko Haram kills 11, burns homes; troops say 22 militants dead.", "source": "AllAfrica", "label": "REPORTED"},
+        {"num": "15", "place": "BANJUL", "text": "Gambia's Barrow seeks third term amid blackouts, high prices.", "source": "AllAfrica", "label": "REPORTED"}
+      ]
+    },
+    {
+      "continent": "AMERICAS",
+      "scene": "wildfire",
+      "items": [
+        {"num": "16", "place": "HAVANA", "text": "Mystery plane drops 'independence' leaflets; Cuba scrambles jet.", "source": "CNN+F24", "label": "CONFIRMED"},
+        {"num": "17", "place": "WASHINGTON", "text": "Court declines to halt Fort Hood firing squad; survivors to attend.", "source": "CNN", "label": "REPORTED"},
+        {"num": "18", "place": "SAN ANTONIO", "text": "ICE officer shoots man at shopping centre, police say.", "source": "CNN", "label": "REPORTED"},
+        {"num": "19", "place": "MINNESOTA", "text": "Off-duty police chief killed in town still raw from school shooting.", "source": "CNN", "label": "REPORTED"}
+      ]
+    },
+    {
+      "continent": "AMERICAS & OCEANIA",
+      "scene": "rainforest",
+      "items": [
+        {"num": "20", "place": "PHOENIX", "text": "Half of Arizona food-stamp users lost benefits; state races back.", "source": "CNN", "label": "REPORTED"},
+        {"num": "21", "place": "RALEIGH", "text": "Father and sons accused of torturing, killing dozens of bears.", "source": "CNN", "label": "REPORTED"},
+        {"num": "22", "place": "NEW YORK", "text": "Bitcoin falls below $50,000 for the first time since 2024.", "source": "Korea Times", "label": "REPORTED"},
+        {"num": "23", "place": "BROOKLYN", "text": "Chef dies after brutal subway attack in New York.", "source": "CNN", "label": "REPORTED"}
+      ]
+    },
+    {
+      "continent": "GLOBAL",
+      "scene": "courtroom",
+      "items": [
+        {"num": "24", "place": "GENEVA", "text": "Lagarde elected next World Economic Forum chair.", "source": "Korea Times", "label": "REPORTED"},
+        {"num": "25", "place": "WASHINGTON", "text": "Regulator proposes sportsbook-style rules for prediction markets.", "source": "CNN", "label": "REPORTED"},
+        {"num": "26", "place": "LONDON", "text": "World's largest sculpture of the sun finds London home.", "source": "France24", "label": "REPORTED"},
+        {"num": "27", "place": "PARIS", "text": "French hopefuls set out AI visions at Paris summit.", "source": "France24", "label": "REPORTED"}
+      ]
+    }
+  ],
+  "also": [
+    {"num": "28", "place": "PARIS", "text": "France deports Swedish climate academic over 7 October remarks.", "source": "France24", "label": "REPORTED"},
+    {"num": "29", "place": "WASHINGTON", "text": "Trump taps Waltz as press secretary.", "source": "CNN", "label": "REPORTED"},
+    {"num": "30", "place": "BEIJING", "text": "China fired satellite weapon at missile in space test, sources say.", "source": "Korea Times", "label": "REPORTED"},
+    {"num": "31", "place": "LONDON", "text": "MI6 chief: 600,000 Russian troops killed.", "source": "CNN", "label": "REPORTED"},
+    {"num": "32", "place": "ROME", "text": "Rome rocked by waves of homemade bombs.", "source": "CNN", "label": "REPORTED"},
+    {"num": "33", "place": "KUALA LUMPUR", "text": "AirAsia Move to cut up to 30% of staff, sources say.", "source": "Korea Times", "label": "REPORTED"}
+  ],
+  "date_check_title": "DATED TO ANOTHER DAY, SO LEFT OUT",
+  "date_check": [
+    "US payrolls fell 6,000 in November (4 Dec, 13:30Z)",
+    "Gaia maps 23 hidden black holes (4 Dec)",
+    "Record November heat, years early (4 Dec)",
+    "Warren Buffett dies aged 96 (3 Dec)",
+    "Iran: 5 ships mined in Hormuz claim (4 Dec)",
+    "Kyiv opera house, malls strikes (4 Dec)"
+  ],
+  "date_check_note": "Nothing above is dated to 5 December.",
+  "legend": {
+    "CONFIRMED": "2+ independent sources",
+    "OFFICIAL": "government or agency statement",
+    "REPORTED": "single wire, unverified",
+    "CLAIM": "asserted, no corroboration"
+  },
+  "tally": {"CONFIRMED": 6, "OFFICIAL": 0, "REPORTED": 27, "CLAIM": 0},
+  "attribution": "AS REPORTED INTO FRIDAY 15:06 UTC · CNN LITE · RT WIRE · SKY NEWS · KOREA TIMES · ALLAFRICA · FRANCE24 · DIRECT-LIVE · NO OCEANIA SOURCE REACHABLE",
+  "method": "EVERY ITEM CARRIED OR FIRST FOLLOWED INTO FRIDAY 15:06 UTC · CLAIMS ATTRIBUTED TO SOURCE"
+}
